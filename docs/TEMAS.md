@@ -1,6 +1,6 @@
 # Temas
 
-Oito temas, cada um um conjunto de tokens `--cp-*` aplicado por
+Nove temas, cada um um conjunto de tokens `--cp-*` aplicado por
 `data-theme` no `<html>`. Os arquivos estão em
 [`../temas/temas.css`](../temas/temas.css) e
 [`../temas/temas.json`](../temas/temas.json).
@@ -12,14 +12,16 @@ Oito temas, cada um um conjunto de tokens `--cp-*` aplicado por
 | **Mata Atlântica** | `#3a6b35` + `#ffd700` | Verde-serra e dourado | medido no portal |
 | **Caatinga** | `#d97724` + `#eab308` | Âmbar e sol do sertão | medido no portal |
 | **Pantanal** | `#0284c7` + `#f59e0b` | Azul-águas e tuiuiú | medido no portal |
+| **Manguebeat** | `#ee5b3b` + `#3bc9a7` | Vermelho-caranguejo e verde-maré | texto 14,84:1; texto-soft 9,33:1; primária 4,98:1 |
 | **Claro** | `#12467b` + `#f7f8fa` | Azul institucional e branco | tema de leitura diurna |
 | **Escuro** | `#4a90d9` + `#0b1220` | Azul-noite e grafite | alternativa neutra |
 | **Alto contraste** | `#000000` + `#ffffff` | Preto e branco puro | acessibilidade |
 
 ## Como escolher
 
-- **Conteúdo de bioma** (Cerrado, Mata Atlântica, Caatinga, Pantanal): a cor
-  acompanha o território; use quando o site já organiza o acervo por região.
+- **Conteúdo de bioma** (Cerrado, Mata Atlântica, Caatinga, Pantanal,
+  Manguebeat): a cor acompanha o território; use quando o site já organiza o
+  acervo por região.
 - **Identidade cívica neutra**: Pequi (padrão do portal) ou Claro/Escuro.
 - **Acessibilidade**: Alto contraste, com `color-scheme: light` forçado e
   rampa ordinal própria.

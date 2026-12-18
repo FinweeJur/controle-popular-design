@@ -13,7 +13,7 @@
 
   Ordem de carregamento:
     fontes/fontshare.css      → Clash Display + General Sans (Fontshare)
-    temas/temas.css           → tokens dos 8 temas
+    temas/temas.css           → tokens dos 9 temas
     componentes/shell.css     → navbar, sumário, tabela, robô, rodapé
     componentes/select.css    → seta de <select> com respiro
     efeitos/efeitos.css       → hover, brilho, pulso, borda elétrica, barra
@@ -24,7 +24,7 @@
   tabela na ordem do HTML, sumário como links.
 -->
 <link rel="stylesheet" href="../fontes/fontshare.css?v=20261118d">
-<link rel="stylesheet" href="../temas/temas.css?v=20261118d">
+<link rel="stylesheet" href="../temas/temas.css?v=20261218a">
 <link rel="stylesheet" href="../componentes/shell.css?v=20261118d">
 <link rel="stylesheet" href="../componentes/select.css?v=20261118d">
 <link rel="stylesheet" href="../efeitos/efeitos.css?v=20261118d">
@@ -400,7 +400,7 @@ Galeria: https://finweejur.github.io/controle-popular-design/exemplos/
 2. Carregue, nesta ordem: fontes/fontshare.css, temas/temas.css, componentes/shell.css,
    componentes/select.css e efeitos/efeitos.css.
 3. Escolha o tema em &lt;html data-theme="pequi"&gt; — Pequi, Cerrado, Mata Atlântica,
-   Caatinga, Pantanal, Claro, Escuro ou Alto contraste.
+   Caatinga, Pantanal, Manguebeat, Claro, Escuro ou Alto contraste.
 4. Use só tokens --cp-*; nunca hex solto. Texto ≥ 12 px, alvo de toque ≥ 36 px,
    contraste ≥ 4.5:1.
 5. Componentes prontos:
@@ -530,6 +530,7 @@ Se faltar informação, pergunte antes de inventar número, fonte ou componente.
     { id: "mata-atlantica", nome: "Mata Atlântica", emoji: "🌿", cor: "#3a6b35", cor2: "#ffd700", desc: "Verde-serra & dourado" },
     { id: "caatinga", nome: "Caatinga", emoji: "🌵", cor: "#d97724", cor2: "#eab308", desc: "Âmbar & sol do sertão" },
     { id: "pantanal", nome: "Pantanal", emoji: "🦜", cor: "#0284c7", cor2: "#f59e0b", desc: "Azul-águas & tuiuiú" },
+    { id: "manguebeat", nome: "Manguebeat", emoji: "🦀", cor: "#ee5b3b", cor2: "#3bc9a7", desc: "Vermelho-caranguejo & maré" },
     { id: "light", nome: "Claro", emoji: "☀️", cor: "#12467b", cor2: "#f7f8fa", desc: "Azul & branco" },
     { id: "dark", nome: "Escuro", emoji: "🌙", cor: "#4a90d9", cor2: "#0b1220", desc: "Azul-noite & grafite" },
     { id: "high-contrast", nome: "Alto contraste", emoji: "◐", cor: "#000000", cor2: "#ffffff", desc: "Preto & branco puro" },

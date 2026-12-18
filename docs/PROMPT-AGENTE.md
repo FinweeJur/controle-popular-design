@@ -15,7 +15,7 @@ Galeria: https://finweejur.github.io/controle-popular-design/exemplos/
 2. Carregue, nesta ordem: fontes/fontshare.css, temas/temas.css, componentes/shell.css,
    componentes/select.css e efeitos/efeitos.css.
 3. Escolha o tema em <html data-theme="pequi"> — Pequi, Cerrado, Mata Atlântica,
-   Caatinga, Pantanal, Claro, Escuro ou Alto contraste.
+   Caatinga, Pantanal, Manguebeat, Claro, Escuro ou Alto contraste.
 4. Use só tokens --cp-*; nunca hex solto. Texto ≥ 12 px, alvo de toque ≥ 36 px,
    contraste ≥ 4.5:1.
 5. Componentes prontos:

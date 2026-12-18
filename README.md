@@ -9,7 +9,7 @@
 
 | Pasta | O que é |
 |---|---|
-| [`temas/`](temas/) | Os 8 temas do portal (Pequi, Cerrado, Mata Atlântica, Caatinga, Pantanal, Claro, Escuro, Alto contraste) em CSS variables + metadados em JSON |
+| [`temas/`](temas/) | Os 9 temas do portal (Pequi, Cerrado, Mata Atlântica, Caatinga, Pantanal, Manguebeat, Claro, Escuro, Alto contraste) em CSS variables + metadados em JSON |
 | [`componentes/`](componentes/) | Peças prontas para copiar: sanfona (`<details>`), seta de `<select>`, tabela ordenável, navbar, sumário, rodapé e robô |
 | [`efeitos/`](efeitos/) | CSS e JS dos efeitos + contador de números e barras |
 | [`fontes/`](fontes/) | Clash Display + General Sans via Fontshare, com os tokens de tipografia |

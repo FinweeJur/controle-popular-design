@@ -41,6 +41,14 @@
     "descricao": "Azul-águas & tuiuiú"
   },
   {
+    "id": "manguebeat",
+    "nome": "Manguebeat",
+    "emoji": "🦀",
+    "cor": "#ee5b3b",
+    "cor2": "#3bc9a7",
+    "descricao": "Vermelho-caranguejo & maré"
+  },
+  {
     "id": "light",
     "nome": "Claro",
     "emoji": "☀️",
